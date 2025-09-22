@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Tailwind css</title>
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+      :root {
+        --gray: #a6a8ad;
+        --blue: #0033ff;
+        --roboto: "Roboto", sans-serif;
+      }
+
+      .container {
+        max-width: 1200px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+    </style>
+  </head>
+  <body class="bg-black text-[var(--roboto)]">
+    <header>
+      <div class="container">
+        <nav class="flex items-center justify-between py-5">
+          <ul class="flex items-center gap-6 text-[var(--gray)]">
+            <li>
+              <a href="" class="logo">
+                <img src="./images/logo.png" alt="" />
+              </a>
+            </li>
+            <li><a href="">Sounds</a></li>
+            <li><a href="">Skills</a></li>
+            <li><a href="">Plugins</a></li>
+            <li><a href="">Studio</a></li>
+            <li><a href="">Community</a></li>
+            <li><a href="">Blog</a></li>
+            <li><a href="">Pricing</a></li>
+          </ul>
+
+          <a href="" class="w-[100px] h-[35px] bg-white text-black flex items-center justify-center rounded-[25px] font-medium hover:opacity-90 transition">
+            Sign up
+          </a>
+        </nav>
+      </div>
+      <div class="w-full h-[90vh] bg-[url('./images/header__img.png')] bg-no-repeat bg-cover bg-center">
+        <div class="container flex flex-col gap-8 justify-center h-full">
+            <h1 class="text-[72px] text-white font-normal leading-[100%] ">
+                Step into the <br>
+                producer’s <br>
+                playground
+            </h1>
+            <p class="max-w-[420px] w-full text-[20px] leading-[24px] text-white">Explore the world’s best sample library and an unmatched marketplace of plugins and DAWs.</p>
+            <a href="" class="w-[125px] h-[50px] rounded bg-[var(--blue)] flex items-center justify-center text-white text-[20px]">Try free</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section>
+                <h2>
+                    About Catalog
+                </h2>
+                <div class="flex items-center gap-20 py-20">
+                    <div class="flex flex-col gap-6 text-white max-w-[450px]">
+                        <h3 class="text-[28px] leading-[36px]">A catalog so deep, it’s dangerous.</h3>
+                        <p class="leading-[24px]">Expertly created and curated samples in any style imaginable. Start swimming in sound.</p>
+                        <a href="" class="w-[160px] h-[50px] rounded bg-[var(--blue)] flex items-center justify-center text-white text-[20px]">Explore Sounds</a>
+                    </div>
+                    <img src="./images/about__img1.png" alt="">
+                </div>
+                <div class="flex items-center gap-20 py-20">
+                    <img src="./images/about__img2.png" alt="">
+                    <div class="flex flex-col items-end gap-6 text-white max-w-[450px] text-right">
+                        <h3 class="text-[28px] leading-[36px]">A workflow that actually flows.</h3>
+                        <p class="leading-[24px]">Preview samples in your track’s key and tempo, drag and drop sounds into your DAW, and organize your favorite samples, MIDI and presets in one place.</p>
+                        <a href="" class="w-[140px] h-[50px] rounded bg-[var(--blue)] flex items-center justify-center text-white text-[20px]">Workflow</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="flex items-center gap-10 py-20 justify-between">
+                <div class="flex flex-col gap-4 max-w-[360px] bg-[#F8F8F8] p-5 py-8 rounded-[15px]">
+                    <img class="w-[200px] mx-auto" src="./images/card1.png" alt="">
+                    <p class="text-[20px] leading-[25px] tracking-[0.3px]">I can always find what I’m looking for on Splice, whether it’s the exact sound I want or just a bit of inspiration.</p>
+                    <span class="text-[var(--gray)]">
+                        Andrew Huang
+                    </span>
+                </div>
+                <div class="flex flex-col gap-4 max-w-[360px] bg-[#F8F8F8] p-5 py-8 rounded-[15px]">
+                    <img class="w-[200px] mx-auto" src="./images/card2.png" alt="">
+                    <p class="text-[20px] leading-[25px] tracking-[0.3px]">Finally a way to buy plugins that works. By paying a little at a time, producers can get legit access to the top VSTs.</p>
+                    <span class="text-[var(--gray)]">
+                        KSHMR
+                    </span>
+                </div>
+                <div class="flex flex-col gap-4 max-w-[360px] bg-[#F8F8F8] p-5 py-8 rounded-[15px]">
+                    <img class="w-[200px] mx-auto" src="./images/card3.png" alt="">
+                    <p class="text-[20px] leading-[25px] tracking-[0.3px]">It’s been fun to dive into Splice’s creator community and explore tools that support my own creative process.</p>
+                    <span class="text-[var(--gray)]">
+                        Kesha Lee
+                    </span>
+                </div>
+            </section>
+        </div>
+    </main>
+
+
+    <footer>
+        <div class="container">
+            <div class="flex items-center justify-between py-[20px]">
+                <a href="" class="logo">
+                    <img src="./images/logo.png" alt="">
+                </a>
+    
+    
+                <ul class="flex gap-[30px] text-[18px] text-#344346">
+                    <li><a class="text-[2px] hover:text-[#FF6A3A] transition" href="">Services</a></li>
+                    <li><a class="text-[2px] hover:text-[#FF6A3A] transition" href="">About</a></li>
+                    <li><a class="text-[2px] hover:text-[#FF6A3A] transition" href="">Сontacts</a></li>
+                </ul>
+
+                <div class="text-white">
+                    icons
+                    &copy;
+                </div>
+            </div>
+        </div>
+  <footer>
+         <ul class=" bg-[#344346] py-10 flex items-start justify-center gap-6 text-[var(--gray)]">
+           &copy 2022 Splice.com All Rights Reserved;
+            <li><a href="">Sounds</a></li>
+            <li><a href="">Skills</a></li>
+            <li><a href="">Plugins</a></li>
+            <li><a href="">Studio</a></li>
+            <li><a href="">Community</a></li>
+            <li><a href="">Blog</a></li>
+            <li><a href="">Pricing</a></li>
+          </ul>
+    </footer>
+
+
+  </body>
+</html>
